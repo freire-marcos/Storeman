@@ -1,0 +1,6 @@
+# src/main/resources/application-docker.yml  (ativado pelo docker-compose)
+spring:
+  datasource:
+    url: jdbc:postgresql://db:5432/loja   # "db" = nome do serviço no compose: o DNS interno do Docker resolve
+    username: ${DB_USER}                  # sem padrão: se faltar a variável, a aplicação nem sobe (falha cedo)
+    password: ${DB_PASS}
