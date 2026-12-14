@@ -17,6 +17,7 @@ public final class ItemPedido {
         }
         this.id = id;
         this.produto = produto;
+        this.quantidade = quantidade;
         this.precoUnitario = Objects.requireNonNull(precoUnitario);
     }
 
